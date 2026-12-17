@@ -1,0 +1,25 @@
+'''
+
+Program 09: Count Vowels in a String
+Problem: Write a Python program to count how many vowels are present in a word.
+
+Vowels are: a, e, i, o, u
+
+Examples:
+Input	Output
+hello	2
+education	5
+python	1
+apple	2
+'''
+
+word = input('enter the word')
+
+count=0
+
+for letter in word:  # Visit every letter/item use for loop 
+    if letter in 'aeiou' :  # checking condition
+        count=count+1
+
+print(count)
+
